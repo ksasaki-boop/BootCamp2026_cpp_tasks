@@ -1,3 +1,3 @@
-C:/Users/h.uemura/CLionProjects/untitled/BootCamp2026_cpp_tasks/cmake-build-debug/CMakeFiles/Hello_world.dir
-C:/Users/h.uemura/CLionProjects/untitled/BootCamp2026_cpp_tasks/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/h.uemura/CLionProjects/untitled/BootCamp2026_cpp_tasks/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/crlstudent/Desktop/kouta.sasaki/BootCamp2026_cpp_tasks/cmake-build-debug/CMakeFiles/Hello_world.dir
+C:/Users/crlstudent/Desktop/kouta.sasaki/BootCamp2026_cpp_tasks/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/crlstudent/Desktop/kouta.sasaki/BootCamp2026_cpp_tasks/cmake-build-debug/CMakeFiles/rebuild_cache.dir
