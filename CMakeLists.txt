@@ -15,3 +15,15 @@ add_executable(
 
 
 #Todo 課題3　実行ファイルをコンパイルできるようにしてください(上記を参考に)
+add_executable(
+        csv_Output
+        csv_Output/csv_Output.cpp
+        csv_Output/crlserial2026.hpp
+)
+# std::threadを使うためのライブラリ
+find_package(Threads REQUIRED)
+target_link_libraries(csv_Output Threads::Threads)
+# VisualStudioでUTF-8の日本語コメントを正しく読むための設定
+if(MSVC)
+    target_compile_options(csv_Output PRIVATE /utf-8)
+endif()
